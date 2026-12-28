@@ -1,0 +1,10 @@
+{
+  "nome": "Fila por Senha",
+  "linguagem": "Python",
+  "descricao": "Distribui senhas e chama por ordem de chegada.",
+  "execucao": "python app.py --db amostra.sqlite3 emitir \"Pessoa A\"",
+  "teste": [
+    "python",
+    "teste.py"
+  ]
+}
